@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Üretilen (çalıştırınca oluşan) çıktı dosyaları
+data/donations.csv
+data/charts/*.png
+models/model.pkl
+
+# Streamlit cache (oluşursa)
+.streamlit/
