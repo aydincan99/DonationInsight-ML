@@ -11,3 +11,11 @@ models/model.pkl
 
 # Streamlit cache (oluşursa)
 .streamlit/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+backups/
